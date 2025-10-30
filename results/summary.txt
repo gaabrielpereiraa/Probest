@@ -1,0 +1,67 @@
+
+=============================================================
+        RESUMO DA ANÁLISE - DADOS NDT
+=============================================================
+
+Este resumo contém informações essenciais para a redação do relatório.
+
+ESTRUTURA DE ARQUIVOS GERADOS:
+-------------------------------
+results/
+├── tables/
+│   ├── stats_by_client.xlsx          # Estatísticas por cliente
+│   ├── stats_by_server.xlsx          # Estatísticas por servidor
+│   ├── client_summary_latex.txt      # Tabela LaTeX resumida
+│   ├── mle_results_client_X.xlsx     # Parâmetros MLE
+│   ├── bayes_results_client_X.xlsx   # Resultados Bayesianos
+│   └── mle_vs_bayes_client_X.xlsx    # Comparação
+│
+└── figures/
+    ├── boxplots_client_X.png         # Boxplots
+    ├── histograms_client_X.png       # Histogramas
+    ├── scatter_client_X.png          # Scatter plots
+    ├── mle_fits_client_X.png         # Ajustes MLE + QQ-plots
+    └── bayes_predictive_client_X.png # Preditivas Bayesianas
+
+SEÇÕES DO RELATÓRIO:
+--------------------
+1. Introdução: contextualizar o problema, objetivos, hipóteses
+
+2. Descrição do Dataset: 
+   - Usar informações de stats_by_client.xlsx
+   - Mencionar número de clientes/servidores
+   - Descrever variáveis e unidades
+
+3. Análise Exploratória (EDA):
+   - Inserir tabelas de stats_by_client.xlsx (usar LaTeX gerado)
+   - Adicionar gráficos: boxplots, histograms, scatter
+   - Comentar assimetrias, outliers, correlações
+   - Justificar escolha dos modelos (Gamma para throughput, Normal para RTT, Beta para perda)
+
+4. Modelagem e Inferência:
+   
+   4.1 MLE:
+   - Usar mle_results_client_X.xlsx
+   - Inserir gráficos de mle_fits_client_X.png
+   - Comentar adequação dos modelos (QQ-plots)
+   
+   4.2 Inferência Bayesiana:
+   - Usar bayes_results_client_X.xlsx
+   - Inserir gráficos de bayes_predictive_client_X.png
+   - Comparar pred_mean vs test_mean
+   - Discutir efeito das priors
+
+5. Discussão e Conclusão:
+   - Usar mle_vs_bayes_client_X.xlsx
+   - Comentar convergência das estimativas
+   - Discutir limitações e sugestões
+
+OBSERVAÇÕES PARA O RELATÓRIO:
+------------------------------
+- Todos os gráficos estão em alta resolução (300 DPI)
+- Tabelas LaTeX prontas em client_summary_latex.txt
+- Valores em notação científica (usar \times 10^{n} no LaTeX)
+- Comparar clientes contrastantes (maior vs menor RTT)
+- Enfatizar: assimetria do throughput, normalidade do RTT, estabilidade da perda
+
+=============================================================
